@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TwistWord - Page Not Found</title>
+  <style>:root {
+  color-scheme: light dark;
+  --bg: #FAF7F2;
+  --surface: #FFFFFF;
+  --text: #1E293B;
+  --muted: #64748B;
+  --primary: #FF6B4A;
+  --border: #E2E8F0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0F172A;
+    --surface: #1E293B;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+    --primary: #FF7B5C;
+    --border: #334155;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px 24px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.brand {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--primary);
+  text-decoration: none;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 16px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+nav a:hover { color: var(--primary); }
+h1 { margin-top: 0; font-size: 1.75rem; line-height: 1.25; }
+h2 { margin-top: 1.6em; font-size: 1.2rem; }
+a { color: var(--primary); }
+code {
+  background: rgba(148, 163, 184, 0.16);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+ul { padding-left: 20px; }
+li { margin-bottom: 6px; }
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+}
+.btn.secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+footer {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card">
+      <h1>Page Not Found</h1>
+      <p>The page you requested could not be found.</p>
+      <div class="btn-row">
+        <a class="btn" href="/">Back to Home</a>
+        <a class="btn secondary" href="/twistword/privacy-policy/">Privacy Policy</a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
